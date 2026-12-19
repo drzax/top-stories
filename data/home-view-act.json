@@ -95,6 +95,98 @@
         "hasLoadPriority": false
       },
       {
+        "type": "medium",
+        "id": "107520140",
+        "contentUri": "coremedia://teaser/107520140",
+        "label": null,
+        "link": "/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
+        "title": "As David Jones starts locking doors, Canberra's Woden store is first to go",
+        "image": {
+          "altText": "Empty glass shelves with yellow signs that say store closing ",
+          "imgSrc": "https://live-production.wcms.abc-cdn.net.au/f4f79e2082d6759d0a736e3439710958?impolicy=wcms_crop_resize&cropH=3114&cropW=4152&xPos=0&yPos=0&width=862&height=647",
+          "imgRatio": "4x3",
+          "width": "862",
+          "height": "647"
+        },
+        "tags": [
+          {
+            "title": "Retail Industry",
+            "link": "/news/topic/retail-industry",
+            "type": "subject",
+            "screenReader": "Topic",
+            "key": "Tag1"
+          }
+        ],
+        "mediaIndicator": null,
+        "synopsis": {
+          "descriptor": {
+            "type": "tagname",
+            "key": "div",
+            "props": {},
+            "children": [
+              {
+                "type": "tagname",
+                "key": "@@standfirst",
+                "props": {},
+                "children": [
+                  {
+                    "type": "text",
+                    "content": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "dates": null
+      },
+      {
+        "type": "generic",
+        "id": "107520016",
+        "contentUri": "coremedia://article/107520016",
+        "label": null,
+        "link": "/news/2026-12-19/barton-highway-double-fatal-calls-for-upgrades/107520016",
+        "title": "Two die in Barton Highway crash a day after renewed calls for upgrades",
+        "content": {
+          "descriptor": {
+            "type": "tagname",
+            "key": "div",
+            "props": {},
+            "children": [
+              {
+                "type": "tagname",
+                "key": "@@standfirst",
+                "props": {},
+                "children": [
+                  {
+                    "type": "text",
+                    "content": "Two people have died at a site known for fatal crashes, a day after a local council called for authorities to prioritise expanding the Barton highway to improve safety. "
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "image": {
+          "altText": "Cars drive along a regional highway surrounded by grass and bush.",
+          "imgSrc": "https://live-production.wcms.abc-cdn.net.au/26b1e07084d8038a617e3c3ac7174186?impolicy=wcms_crop_resize&cropH=1080&cropW=1440&xPos=240&yPos=0&width=160&height=120",
+          "imgRatio": "4x3",
+          "width": "160",
+          "height": "120"
+        },
+        "tags": [
+          {
+            "title": "Road Accidents and Incidents",
+            "link": "/news/topic/road-accidents-and-incidents",
+            "type": "subject",
+            "screenReader": "Topic",
+            "key": "Tag1"
+          }
+        ],
+        "mediaIndicator": null,
+        "dates": null
+      },
+      {
         "type": "rich",
         "id": "107514096",
         "targetId": "107513386",
@@ -337,7 +429,19 @@
         ],
         "mediaIndicator": null,
         "dates": null
-      },
+      }
+    ],
+    "stateRail": {
+      "limit": 5
+    }
+  },
+  "moreNews": {
+    "id": "107080820",
+    "uri": "coremedia://dynamiccollection/107080820",
+    "title": "ACT",
+    "moduleKey": "app://module/news-homepage-more-news",
+    "moduleLabel": "More News",
+    "items": [
       {
         "type": "generic",
         "id": "107508946",
@@ -384,17 +488,6 @@
         "mediaIndicator": null,
         "dates": null
       }
-    ],
-    "stateRail": {
-      "limit": 5
-    }
-  },
-  "moreNews": {
-    "id": "107080820",
-    "uri": "coremedia://dynamiccollection/107080820",
-    "title": "ACT",
-    "moduleKey": "app://module/news-homepage-more-news",
-    "moduleLabel": "More News",
-    "items": []
+    ]
   }
 }
