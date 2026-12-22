@@ -9,13 +9,104 @@
     "moduleLabel": "Top Stories",
     "items": [
       {
+        "type": "rich",
+        "id": "107528492",
+        "targetId": "107523958",
+        "contentUri": "coremedia://teaser/107528492",
+        "label": null,
+        "title": "NDIS fraud taskforce 'weeding out' NT public servants",
+        "content": {
+          "descriptor": {
+            "type": "tagname",
+            "key": "div",
+            "props": {},
+            "children": [
+              {
+                "type": "tagname",
+                "key": "@@standfirst",
+                "props": {},
+                "children": [
+                  {
+                    "type": "text",
+                    "content": "The NDIS fraud taskforce has sent more than 50 'integrity reports' to the Northern Territory government in nine months, as part of a crack down on bureaucrats allegedly leveraging their position for personal gain."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "dates": {
+          "firstPublished": "2026-12-22T02:57:03+00:00",
+          "lastUpdated": "2026-12-22T02:57:03+00:00"
+        },
+        "link": "/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958",
+        "related": {
+          "title": null,
+          "videos": [],
+          "audio": [],
+          "articles": []
+        },
+        "gallery": [
+          {
+            "desktop": {
+              "altText": "NDIS sign",
+              "imgSrc": "https://live-production.wcms.abc-cdn.net.au/dec9932c3ac8574b45dc1b6d1203b5e7?impolicy=wcms_crop_resize&cropH=3333&cropW=3333&xPos=1505&yPos=0&width=862&height=862"
+            }
+          }
+        ],
+        "thumbnail": [
+          {
+            "desktop": {
+              "altText": "NDIS sign",
+              "imgSrc": "https://live-production.wcms.abc-cdn.net.au/dec9932c3ac8574b45dc1b6d1203b5e7?impolicy=wcms_crop_resize&cropH=3333&cropW=5000&xPos=0&yPos=0&width=862&height=575",
+              "imgRatio": "3x2",
+              "width": "862",
+              "height": "575"
+            },
+            "sources": [
+              {
+                "altText": "NDIS sign",
+                "imgSrc": "https://live-production.wcms.abc-cdn.net.au/dec9932c3ac8574b45dc1b6d1203b5e7?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485",
+                "imgRatio": "16x9",
+                "width": "862",
+                "height": "485",
+                "media": "(max-width:767px)"
+              }
+            ]
+          }
+        ],
+        "tags": [
+          {
+            "text": "James Elton",
+            "title": "By James Elton",
+            "link": "https://www.abc.net.au/news/james-elton/10787000",
+            "avatar": {
+              "alt": "A journalist wears a button-up shirt and serious facial expression.",
+              "fallbackLetter": "J",
+              "imgSrc": "https://live-production.wcms.abc-cdn.net.au/61dc643ef2f4090f3935e8008a8bc255?impolicy=wcms_crop_resize&cropH=957&cropW=957&xPos=470&yPos=41&width=160&height=160"
+            },
+            "type": "author",
+            "key": "Tag1"
+          },
+          {
+            "title": "People With Disability",
+            "link": "/news/topic/people-with-disability",
+            "type": "subject",
+            "screenReader": "Topic",
+            "key": "Tag2"
+          }
+        ],
+        "readTime": 3,
+        "hasLoadPriority": false
+      },
+      {
         "type": "generic",
         "id": "107522846",
         "contentUri": "coremedia://article/107522846",
         "theme": "sand",
         "label": null,
         "link": "/news/2026-12-22/nt-clp-lia-finocchiaro-offers-blueprint-for-victoria-jess-wilson/107522846",
-        "title": "Tough-on-crime and scrapping treaty? Victoria is about to walk a well-worn path",
+        "title": "Tough on crime and scrapping Treaty? Victoria is about to walk a well-worn path",
         "content": {
           "descriptor": {
             "type": "tagname",
@@ -334,7 +425,19 @@
         ],
         "mediaIndicator": null,
         "dates": null
-      },
+      }
+    ],
+    "stateRail": {
+      "limit": 5
+    }
+  },
+  "moreNews": {
+    "id": "107080826",
+    "uri": "coremedia://dynamiccollection/107080826",
+    "title": "NT",
+    "moduleKey": "app://module/news-homepage-more-news",
+    "moduleLabel": "More News",
+    "items": [
       {
         "type": "generic",
         "id": "107516252",
@@ -381,17 +484,6 @@
         "mediaIndicator": null,
         "dates": null
       }
-    ],
-    "stateRail": {
-      "limit": 5
-    }
-  },
-  "moreNews": {
-    "id": "107080826",
-    "uri": "coremedia://dynamiccollection/107080826",
-    "title": "NT",
-    "moduleKey": "app://module/news-homepage-more-news",
-    "moduleLabel": "More News",
-    "items": []
+    ]
   }
 }
