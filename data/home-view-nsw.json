@@ -9,12 +9,104 @@
     "moduleLabel": "Top Stories",
     "items": [
       {
+        "type": "generic",
+        "id": "107544518",
+        "contentUri": "coremedia://article/107544518",
+        "label": null,
+        "link": "/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
+        "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
+        "content": {
+          "descriptor": {
+            "type": "tagname",
+            "key": "div",
+            "props": {},
+            "children": [
+              {
+                "type": "tagname",
+                "key": "@@standfirst",
+                "props": {},
+                "children": [
+                  {
+                    "type": "text",
+                    "content": "NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "image": {
+          "altText": "A car covered in a tarp on a bridge.",
+          "imgSrc": "https://live-production.wcms.abc-cdn.net.au/d8d6887f58b0c1b5430b9b0df89c3b8c?impolicy=wcms_crop_resize&cropH=1080&cropW=1440&xPos=480&yPos=0&width=160&height=120",
+          "imgRatio": "4x3",
+          "width": "160",
+          "height": "120"
+        },
+        "tags": [
+          {
+            "title": "Transport Accidents and Incidents",
+            "link": "/news/topic/transport-accidents-and-incidents",
+            "type": "subject",
+            "screenReader": "Topic",
+            "key": "Tag1"
+          }
+        ],
+        "mediaIndicator": null,
+        "dates": null
+      },
+      {
+        "type": "generic",
+        "id": "107505194",
+        "contentUri": "coremedia://article/107505194",
+        "label": null,
+        "link": "/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194",
+        "title": "Timber town ponders future as logging ban looms",
+        "content": {
+          "descriptor": {
+            "type": "tagname",
+            "key": "div",
+            "props": {},
+            "children": [
+              {
+                "type": "tagname",
+                "key": "@@standfirst",
+                "props": {},
+                "children": [
+                  {
+                    "type": "text",
+                    "content": "Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future. "
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "image": {
+          "altText": "Dozens of tree logs surrounding a large harvesting machine",
+          "imgSrc": "https://live-production.wcms.abc-cdn.net.au/8d2d43a8dc18317d093b54ec28ff490c?impolicy=wcms_crop_resize&cropH=686&cropW=915&xPos=0&yPos=0&width=160&height=120",
+          "imgRatio": "4x3",
+          "width": "160",
+          "height": "120"
+        },
+        "tags": [
+          {
+            "title": "Forestry, Logging and Timber Industry",
+            "link": "/news/topic/forestry-logging-and-timber-industry",
+            "type": "subject",
+            "screenReader": "Topic",
+            "key": "Tag1"
+          }
+        ],
+        "mediaIndicator": null,
+        "dates": null
+      },
+      {
         "type": "rich",
         "id": "107544424",
         "targetId": "107533860",
         "contentUri": "coremedia://teaser/107544424",
         "label": null,
-        "title": "Renter says her Sydney home heats up 'like a pizza oven' in summer",
+        "title": "Renter's Sydney home too hot to sleep in her own bedroom",
         "content": {
           "descriptor": {
             "type": "tagname",
@@ -307,7 +399,19 @@
         ],
         "mediaIndicator": null,
         "dates": null
-      },
+      }
+    ],
+    "stateRail": {
+      "limit": 5
+    }
+  },
+  "moreNews": {
+    "id": "107080824",
+    "uri": "coremedia://dynamiccollection/107080824",
+    "title": "NSW",
+    "moduleKey": "app://module/news-homepage-more-news",
+    "moduleLabel": "More News",
+    "items": [
       {
         "type": "generic",
         "id": "106408356",
@@ -354,17 +458,6 @@
         "mediaIndicator": null,
         "dates": null
       }
-    ],
-    "stateRail": {
-      "limit": 5
-    }
-  },
-  "moreNews": {
-    "id": "107080824",
-    "uri": "coremedia://dynamiccollection/107080824",
-    "title": "NSW",
-    "moduleKey": "app://module/news-homepage-more-news",
-    "moduleLabel": "More News",
-    "items": []
+    ]
   }
 }
